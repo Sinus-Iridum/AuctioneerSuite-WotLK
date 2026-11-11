@@ -1,0 +1,5 @@
+AuctioneerSuite r13
+
+- Drop CPS down to 1000. 2000 seems safe if nothing else is happening, but we need
+  margins.
+- Make SendChatMessage / SendAddonMessage hooking optional.

@@ -1,0 +1,4 @@
+AuctioneerSuite r15
+
+- Removed _optional_ ChatThrottleLib:Hook() function and there was much rejoicing by
+  all.

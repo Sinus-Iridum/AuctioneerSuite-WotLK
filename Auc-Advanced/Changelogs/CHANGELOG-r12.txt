@@ -1,0 +1,5 @@
+AuctioneerSuite r12
+
+- Hooks SendChatMessage / SendAdd[Oo]nMessage.
+- Provides extra functions for sending prioritized messages.
+- Does full balancing between the three priorities ("ALERT", "NORMAL", "BULK").

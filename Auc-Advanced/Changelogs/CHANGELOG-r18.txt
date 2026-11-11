@@ -1,0 +1,3 @@
+AuctioneerSuite r18
+
+- Add README.txt and package for upload to wowi.

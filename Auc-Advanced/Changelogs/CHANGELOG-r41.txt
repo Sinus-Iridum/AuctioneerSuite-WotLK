@@ -1,0 +1,5 @@
+AuctioneerSuite r41
+
+- Allow new "target" parameter in SendAddonMessage (gets introduced in 2.1).
+- Move constants (cps, burst size, etc) from locals to member variables to allow
+  tweaking from outside sources as requested by power users (huhu, phear).

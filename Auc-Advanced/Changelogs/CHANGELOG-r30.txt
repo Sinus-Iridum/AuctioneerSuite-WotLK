@@ -1,0 +1,4 @@
+AuctioneerSuite r30
+
+- Reduce max CPS from 1000 to 800.
+- Reduce max burst from 8000 to 4000.

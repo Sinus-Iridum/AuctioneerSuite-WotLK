@@ -1,0 +1,5 @@
+AuctioneerSuite r48
+
+- Fix an unending error barfer if the number of unique destinations ever exceeded 25
+  (garbage collector was broken).
+- Add assert(len<255) to :SendChatMessage() also.

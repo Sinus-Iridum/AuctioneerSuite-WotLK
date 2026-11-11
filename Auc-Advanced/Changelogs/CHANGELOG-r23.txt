@@ -1,0 +1,4 @@
+AuctioneerSuite r23
+
+- Use string.format() for string concatenation.
+- Up to version 9 - pushing to wowi.

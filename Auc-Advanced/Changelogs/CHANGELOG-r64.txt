@@ -1,0 +1,6 @@
+AuctioneerSuite r64
+
+- TOC version 30000.
+- No longer LoD due to 3.0.2 bug.
+- "prefix" is no longer optional (not that anyone ever left it as nil to my
+  knowledge).

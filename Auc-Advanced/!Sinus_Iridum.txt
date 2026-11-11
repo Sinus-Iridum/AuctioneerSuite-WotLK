@@ -1,0 +1,168 @@
+AuctioneerSuite for WoW 3.3.5a
+Maintainer: Sinus_Iridum
+GitHub profile: https://github.com/Sinus-Iridum
+Project page: https://github.com/Sinus-Iridum/AuctioneerSuite-WotLK
+
+v1.00.001
+- Added the full release history and the missing per-version changelogs.
+- Updated the release version and maintainer links.
+
+v1.00.000
+- Removed the recurring Informant welcome message and first-run introduction popup.
+
+v5.8.4723
+- Release details unavailable.
+
+r65
+- Release details unavailable.
+
+r64
+- TOC version 30000.
+- No longer LoD due to 3.0.2 bug.
+- "prefix" is no longer optional (not that anyone ever left it as nil to my
+  knowledge).
+
+r63
+- Release details unavailable.
+
+r62
+- Release details unavailable.
+
+r60
+- Release details unavailable.
+
+r56
+- Release details unavailable.
+
+r54
+- Release details unavailable.
+
+r53
+- Add optional "queueName" parameter as last arg to both Send functions.
+
+r52
+- Release details unavailable.
+
+r51
+- Sigh, fix the fix.
+
+r50
+- Better fix for copy&pasting ChatThrottleLib into a lua file that gets it into its
+  head to "local ChatThrottleLib" (aka AceComm).
+
+r49
+- Release details unavailable.
+
+r48
+- Fix an unending error barfer if the number of unique destinations ever exceeded 25
+  (garbage collector was broken).
+- Add assert(len<255) to :SendChatMessage() also.
+
+r47
+- Release details unavailable.
+
+r46
+- Release details unavailable.
+
+r45
+- SendAddonMessage: assert() that text+prefix+1<=255 since exceeding it will cause a
+  disconnect, which may look like overload problems when in fact they aren't.
+
+r44
+- Release details unavailable.
+
+r43
+- Release details unavailable.
+
+r42
+- Release details unavailable.
+
+r41
+- Allow new "target" parameter in SendAddonMessage (gets introduced in 2.1).
+- Move constants (cps, burst size, etc) from locals to member variables to allow
+  tweaking from outside sources as requested by power users (huhu, phear).
+
+r40
+- Release details unavailable.
+
+r39
+- Release details unavailable.
+
+r38
+- Release details unavailable.
+
+r37
+- Release details unavailable.
+
+r36
+- Release details unavailable.
+
+r33
+- Up version number in .toc to match .lua (12->13).
+
+r32
+- Release details unavailable.
+
+r31
+- Release details unavailable.
+
+r30
+- Reduce max CPS from 1000 to 800.
+- Reduce max burst from 8000 to 4000.
+
+r29
+- Clamp VERY hard the 5 first seconds after login and zoning.
+
+r25
+- V10 for real now.
+
+r24
+- Don't hook SendAddonMessage if it doesn't exist.
+
+r23
+- Use string.format() for string concatenation.
+- Up to version 9 - pushing to wowi.
+
+r22
+- Release details unavailable.
+
+r21
+- Release details unavailable.
+
+r20
+- Allow "prefix" to be nil in :SendChatMessage() - use one flow per "this".
+- Add a stats module that can be used during devel.
+- Adaptive throttling according to frame rate.
+
+r19
+- Add ChatThrottleLib.xml to allow for easy directory-based embedding. (Just include
+  ChatThrottleLib/ChatThrottleLib.xml in your .toc).
+
+r18
+- Add README.txt and package for upload to wowi.
+
+r17
+- Will now immediately pass messages to APIs as long as queuing is not necessary (= no
+  lag unless there needs to be).
+- Will now allow burst output of up to 8KB.
+
+r16
+- Release details unavailable.
+
+r15
+- Removed _optional_ ChatThrottleLib:Hook() function and there was much rejoicing by
+  all.
+
+r14
+- Will now clean out portions of its recycling bins too once in a while.
+
+r13
+- Drop CPS down to 1000. 2000 seems safe if nothing else is happening, but we need
+  margins.
+- Make SendChatMessage / SendAddonMessage hooking optional.
+
+r12
+- Hooks SendChatMessage / SendAdd[Oo]nMessage.
+- Provides extra functions for sending prioritized messages.
+- Does full balancing between the three priorities ("ALERT", "NORMAL", "BULK").
+

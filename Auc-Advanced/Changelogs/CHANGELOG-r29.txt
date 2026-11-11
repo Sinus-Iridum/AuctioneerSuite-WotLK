@@ -1,0 +1,3 @@
+AuctioneerSuite r29
+
+- Clamp VERY hard the 5 first seconds after login and zoning.

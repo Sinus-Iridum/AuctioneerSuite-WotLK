@@ -1,0 +1,23 @@
+## X-GitHub-Repository: https://github.com/Sinus-Iridum/AuctioneerSuite-WotLK
+## X-GitHub: https://github.com/Sinus-Iridum
+## Title: SlideBar |cff224477(lib)
+## Notes: Allows alternative placement of minimap icons into an expanding bar that sits off the side of the screen, just below the Minimap, by default.
+## OptionalDeps: !Swatter
+##
+## Interface: 30300
+## LoadOnDemand: 0
+## SavedVariables: SlideBarConfig
+##
+## Version: 5.8.4723 (CreepyKangaroo)
+## Revision: $Id: SlideBar.toc 229 2009-12-08 21:17:49Z Nechckn $
+## URL: http://auctioneeraddon.com/
+## Author: Norganna's AddOns
+## X-Fork-Version: 1.00.001
+## X-AuctioneerSuiteBuild: WotLK 3.3.5a v1.00.001
+## X-Original-Author: Norganna's AddOns
+## X-Original-Version: 5.8.4723 (CreepyKangaroo)
+## X-Original-Interface: 30300
+## X-Fork-Author: Sinus_Iridum
+## X-Maintainer: Sinus_Iridum
+##
+Load.xml

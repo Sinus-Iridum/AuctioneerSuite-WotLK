@@ -1,0 +1,26 @@
+## X-GitHub-Repository: https://github.com/Sinus-Iridum/AuctioneerSuite-WotLK
+## X-GitHub: https://github.com/Sinus-Iridum
+## Title: Auc:Stat:Histogram
+## Notes: Statistics extension for Auctioneer that uses a histogram data collection method.
+##
+## Interface: 30300
+## LoadOnDemand: 0
+## Disabled: 1
+## Dependencies: Auc-Advanced
+## SavedVariables: AucAdvancedStatHistogramData, AucAdvancedStatHistogramTotalData
+##
+## Version: 5.8.4723 (CreepyKangaroo)
+## Revision: $Id: Auc-Stat-Histogram.toc 4566 2009-12-08 14:43:28Z Nechckn $
+## URL: http://auctioneeraddon.com/
+## Author: Norganna's AddOns
+## X-Fork-Version: 1.00.001
+## X-AuctioneerSuiteBuild: WotLK 3.3.5a v1.00.001
+## X-Original-Author: Norganna's AddOns
+## X-Original-Version: 5.8.4723 (CreepyKangaroo)
+## X-Original-Interface: 30300
+## X-Fork-Author: Sinus_Iridum
+## X-Maintainer: Sinus_Iridum
+## X-Part-Of: Auctioneer
+##
+
+StatHistogram.lua

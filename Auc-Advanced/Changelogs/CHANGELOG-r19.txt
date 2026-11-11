@@ -1,0 +1,4 @@
+AuctioneerSuite r19
+
+- Add ChatThrottleLib.xml to allow for easy directory-based embedding. (Just include
+  ChatThrottleLib/ChatThrottleLib.xml in your .toc).

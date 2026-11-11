@@ -1,0 +1,4 @@
+AuctioneerSuite r45
+
+- SendAddonMessage: assert() that text+prefix+1<=255 since exceeding it will cause a
+  disconnect, which may look like overload problems when in fact they aren't.

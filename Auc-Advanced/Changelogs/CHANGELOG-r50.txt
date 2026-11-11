@@ -1,0 +1,4 @@
+AuctioneerSuite r50
+
+- Better fix for copy&pasting ChatThrottleLib into a lua file that gets it into its
+  head to "local ChatThrottleLib" (aka AceComm).

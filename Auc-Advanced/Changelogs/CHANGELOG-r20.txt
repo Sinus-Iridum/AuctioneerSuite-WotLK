@@ -1,0 +1,5 @@
+AuctioneerSuite r20
+
+- Allow "prefix" to be nil in :SendChatMessage() - use one flow per "this".
+- Add a stats module that can be used during devel.
+- Adaptive throttling according to frame rate.

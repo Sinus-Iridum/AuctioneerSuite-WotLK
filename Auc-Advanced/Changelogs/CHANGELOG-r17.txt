@@ -1,0 +1,5 @@
+AuctioneerSuite r17
+
+- Will now immediately pass messages to APIs as long as queuing is not necessary (= no
+  lag unless there needs to be).
+- Will now allow burst output of up to 8KB.

@@ -1,0 +1,3 @@
+AuctioneerSuite r33
+
+- Up version number in .toc to match .lua (12->13).
